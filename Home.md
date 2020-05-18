@@ -1,4 +1,4 @@
-Welcome to the .NetPhotoAlbum wiki!
+Welcome to the **.NetPhotoAlbum** wiki!
 * .NetPhotoAlbum is a component for C# .Net Winform applications.
 * %100 Free to use and open to development.
 * If you think you have made a good improvement on **.NetPhotoAlbum**, share it with me. So we can share with other developers too.
