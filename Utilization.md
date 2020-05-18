@@ -1,3 +1,7 @@
 # **.NetPhotoAlbum Utilization**
 
 ***
+### Properties
+
+***
+### DataSource
