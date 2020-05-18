@@ -12,4 +12,4 @@
 >+ Zoom and Move
 >+ Catalog view
 >+ List view
-> >+ Big picture
+>+ Big picture
