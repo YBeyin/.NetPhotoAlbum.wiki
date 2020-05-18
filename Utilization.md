@@ -2,7 +2,7 @@
 
 ***
 ### Skills
-**Show the selected picture in big picture mode then return to list via mouse right click or circular button.**
+**Show the selected picture in big picture mode then return to list / catalog via mouse right click or circular button.**
 * ![Big Picture](https://i.imgur.com/corhrV8.gif)
 ***
 **Zoom in-out with mouse and move the image to anywhere you want.**
