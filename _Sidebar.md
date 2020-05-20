@@ -9,7 +9,7 @@
 >+ How to give border?
 ***
 ### Skills
->+ Zoom and Move
->+ Catalog view
+>+ [Zoom and Move](https://github.com/YBeyin/.NetPhotoAlbum/wiki/Skills#zoom-and-move)
+>+ [Catalog view](https://github.com/YBeyin/.NetPhotoAlbum/wiki/Skills#catalog-view)
 >+ List view
 >+ Big picture
