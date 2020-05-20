@@ -3,7 +3,7 @@
 >+ [How to install?](https://github.com/YBeyin/.NetPhotoAlbum/wiki/Installation)
 >+ [How to show images?](https://github.com/YBeyin/.NetPhotoAlbum/wiki/Utilization#datasource-)
 >+ [Whic image extensions?](https://github.com/YBeyin/.NetPhotoAlbum/wiki/Utilization#compatible-extensions-)
->+ How to zoom?
+>+ [How to zoom?](https://github.com/YBeyin/.NetPhotoAlbum/wiki/Skills#zoom-and-move)
 >+ How to change ... color?
 >+ How to change controls location?
 >+ How to give border?
