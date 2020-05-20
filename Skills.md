@@ -6,10 +6,10 @@ Creates a list of `Thumbnails` with catalog style.
 ***
 
 ### Zoom and Move
-**Zoom in-out with mouse and move the image to anywhere you want.**
+Zoom in-out with `mouse wheel` and move the image to anywhere you want.
 * ![Zoom via mouse](https://i.imgur.com/oDE6Cbw.gif)
 ***
-**Zoom in-out with trackbar and move the image with control buttons to anywhere you want.**
+Zoom in-out with `trackbar` and move the image with `control buttons` to anywhere you want.
 * ![Zoom via controls](https://i.imgur.com/7xT4Xcv.gif)
 ***
 
