@@ -24,3 +24,5 @@ When you initialize a **.NetPhotoAlbum** component, you must give a data source 
 > * **.NetPhotoAlbum** always checks the `Path` if `Path` has a valid value, component will dispose the image from `DataSource` if there is any image.
 > * If you want to use only `Path` parameter, null `Image` parameter will not become a problem.
 * **Information** parameter is carries `string` value for album object **(Only for `AlbumStyle.List` for now)**. You can show some string on album object with this parameter. If you don't want, just let it be `null` .
+
+* **Url** Not included yet but i hope so soon...
