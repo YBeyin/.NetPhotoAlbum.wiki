@@ -21,5 +21,6 @@ When you initialize a **.NetPhotoAlbum** component, you must give a data source 
 * **Image** parameter is for carry the data of raw image. If you do not have enought ram, do not use this parameter. Because of when you are use this parameters, your images will be loaded to component all together. And that may reduce the performance. Also if you given a path to **Path** parameter, component will dispose the image from **Image** parameter.
 > **Recommended usage** of `Image` parameter: 20 or less number of images that have 720p and lover resolutions.
 * **Path (RECOMMENDED)** parameter is holds the file path of images. When you give a value to this parameter, component will create `Thumbnails` from file path, and when you double click on any album object, image will be loaded from the `Path` .
-> Component always checks the `Path` if `Path` has a valid value, component will dispose the image from `DataSource` if there is any image.
-* **Information** parameter is...Soon...
+> * **.NetPhotoAlbum** always checks the `Path` if `Path` has a valid value, component will dispose the image from `DataSource` if there is any image.
+> * If you want to use only `Path` parameter, null `Image` parameter will not become a problem.
+* **Information** parameter is carries `string` value for album object **(Only for `AlbumStyle.List` for now)**. You can show some string on album object with this parameter. If you don't want, just let it be `null` .
