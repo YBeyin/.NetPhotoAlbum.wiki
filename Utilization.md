@@ -20,5 +20,5 @@ When you initialize a **.NetPhotoAlbum** component, you must give a data source 
 * **Id** parameter is required for selection of an image from album. When you double click on an image at album, component will check the `Id` and then, original image will be loaded to singular picture box.
 * **Image** parameter is for carry the data of raw image. If you do not have enought ram, do not use this parameter. Because of when you are use this parameters, your images will be loaded to component all together. And that may reduce the performance. Also if you given a path to **Path** parameter, component will dispose the image from **Image** parameter.
 > **Recommended usage** of `Image` parameter: 20 or less number of images that have 720p and lover resolutions.
-* **Path** parameter is... Soon...
+* **Path (RECOMMENDED)** parameter is holds the file path of images. When you give a value to this parameter, component will create `Thumbnails` from file path, and when you double click on any album object, image will be loaded from the `Path` .
 * **Information** parameter is...Soon...
