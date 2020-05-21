@@ -16,10 +16,15 @@ These properties are for main component.
 
 ### Design Catalog Object
 * **CatalogObjBorder**
+`System.Windows.Forms.BorderStyle` type property. Creates compatible borders for catalog object picture box.
 * **CatalogObjImgBackColor**
+`System.Drawing.Color` type property. Changes back color of picture box of catalog object.
 * **CatalogObjImgHoverColor**
+`System.Drawing.Color` type property. Changes back color of picture box of catalog object when the mouse hover on it.
 * **CatalogObjImgMode**
+`System.Windows.Forms.PictureBoxSizeMode` type property. Changes the `PictureBoxSizeMode` of catalog object's picture box.
 * **CatalogObjSize**
+`System.Drawing.Size` type property. Sets the size of catalog object.
 
 
 Editing...
