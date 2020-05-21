@@ -26,3 +26,30 @@ When you initialize a **.NetPhotoAlbum** component, you must give a data source 
 * **Information** parameter is carries `string` value for album object **(Only for `AlbumStyle.List` for now)**. You can show some string on album object with this parameter. If you don't want, just let it be `null` .
 
 * **Url** Not included yet but i hope so soon...
+
+**_Usage Of Path As Data Source_**
+```C#
+ List<ObjectDataSource> Objs = new List<ObjectDataSource>();
+ for (int i = 0; i < 15; i++)
+ {
+    ObjectDataSource obj = new ObjectDataSource();    
+    obj.Path = @"D:\ "somefilepath" \Test.jpg";
+    obj.Information = "Test Picture " + i.ToString();
+    Objs.Add(obj);
+ }
+ netPhotoAlbum1.DataSource = Objs;
+```
+
+
+**_Usage Of Image As Data Source_**
+```C#
+ List<ObjectDataSource> Objs = new List<ObjectDataSource>();
+ for (int i = 0; i < 15; i++)
+ {
+    ObjectDataSource obj = new ObjectDataSource();    
+    obj.Image = Image.FromFile("Some image path"); // or raw image
+    obj.Information = "Test Picture " + i.ToString();
+    Objs.Add(obj);
+ }
+ netPhotoAlbum1.DataSource = Objs;
+```
