@@ -12,6 +12,6 @@ These properties are for main component.
 * **AlbumStyle**
 `NetPhotoAlbum.AlbumStyle` type property.Decides to type of album object.
 > There are 2 type of `AlbumStyle` for now.`List` and `Catalog`.
-![AlbumStyle](https://i.imgur.com/334Cw5J.gif)
+* ![AlbumStyle](https://i.imgur.com/334Cw5J.gif)
 
 Editing...
